@@ -4,11 +4,11 @@
 <div align="center">
   
 ### Programming languages
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=js,html,cpp,css" alt="Moje technologie" />
 </p>
 
-<p align="left">
+<p align="center">
   <img src="https://skillicons.dev/icons?i=bash,php,powershell,discord,notion,lua" alt="Reszta" />
 </p>
 
