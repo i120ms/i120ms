@@ -19,7 +19,7 @@
   ![snake gif](https://github.com/i120ms/i120ms/blob/output/github-snake-dark.svg)
 </div>
 
-  ╱|、
-(˚ˎ 。7
-|、˜〵
-じしˍ,)ノ
+&nbsp; ╱|、<br> 
+(˚ˎ 。7  <br>
+|、˜〵       
+じしˍ,)ノ 
