@@ -1,4 +1,4 @@
-<h2 align="center">Igor</h2>
+<h1 align="center">Igor</h1>
 
 <div align="center">
   
