@@ -10,4 +10,4 @@
   <img src="https://skillicons.dev/icons?i=bash,php,powershell,discord,notion,lua" alt="Reszta" />
 </p>
 
-### 
+![snake gif](https://github.com/YOUR_USERNAME/YOUR_USERNAME/blob/output/github-snake-dark.svg)
