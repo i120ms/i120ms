@@ -11,7 +11,4 @@
 </p>
 
 ###
-![snake gif](https://github.com/i.120ms/i.120ms/blob/output/github-snake.svg)
-
-###
-.
+![snake gif](https://github.com/i120ms/i120ms/blob/output/github-snake.svg)
