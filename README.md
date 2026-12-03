@@ -11,4 +11,6 @@
 </p>
 
 ###
-<div align="center">![snake gif](https://github.com/i120ms/i120ms/blob/output/github-snake-dark.svg)</div>
+<div align="center"> 
+  ![snake gif](https://github.com/i120ms/i120ms/blob/output/github-snake-dark.svg)
+</div>
